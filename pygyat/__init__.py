@@ -39,5 +39,7 @@ GYAT2PY_MAPPINGS = {
     "sigma": ">",
     "beta": "<",
     "diddy": "in",
-    "pluh": "pass"
+    "pluh": "pass",
+    "hold\s+up": "await",
+    "nah\s+imma\s+do\s+my\s+own\s+thing": "async"
 }
